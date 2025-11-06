@@ -6,3 +6,5 @@ These trends highlight how startup success isn’t just about being in the “ri
 Cybersecurity and FinTech show that maturity and focus can outperform hype. Meanwhile, industries like EdTech prove that scale doesn’t always equal profit.
 
 The startup landscape is evolving fast - but one thing’s clear: efficiency is the new growth.
+
+Link: https://drive.google.com/file/d/1Vj4AkS9AzeI7PnowreRtxPCs1hA5BdsC/view?usp=sharing
